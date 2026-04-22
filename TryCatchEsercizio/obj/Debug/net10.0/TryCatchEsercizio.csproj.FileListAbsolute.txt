@@ -1,0 +1,14 @@
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\bin\Debug\net10.0\TryCatchEsercizio.exe
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\bin\Debug\net10.0\TryCatchEsercizio.deps.json
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\bin\Debug\net10.0\TryCatchEsercizio.runtimeconfig.json
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\bin\Debug\net10.0\TryCatchEsercizio.dll
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\bin\Debug\net10.0\TryCatchEsercizio.pdb
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.AssemblyInfoInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.AssemblyInfo.cs
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.csproj.CoreCompileInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.dll
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\refint\TryCatchEsercizio.dll
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.pdb
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\TryCatchEsercizio.genruntimeconfig.cache
+C:\Users\lorenzo\Desktop\c sharp\TryCatchEsercizio\TryCatchEsercizio\obj\Debug\net10.0\ref\TryCatchEsercizio.dll

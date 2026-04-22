@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TryCatchEsercizio/1.0.0": {
+        "runtime": {
+          "TryCatchEsercizio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TryCatchEsercizio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
